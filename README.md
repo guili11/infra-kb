@@ -14,6 +14,7 @@ The goal is not only to understand technologies, but to develop the ability to a
 - [Linux and kernel fundamentals](./01-底层与Linux内核/)
 - [System deep dives](./07-系统专题/)
 - [Backend foundations](./08-后端资料/README.md)
+- [Skill: knowledge-diagram（技术知识可视化规范）](./.agents/skills/knowledge-diagram/SKILL.md)
 
 ## Scope and provenance
 
